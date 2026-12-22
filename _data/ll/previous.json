@@ -1,23 +1,31 @@
 {
   "count": 759,
-  "next": "https://ll.thespacedevs.com/2.2.0/launch/?format=json&limit=10&lsp__ids=121&mode=detailed&net__lt=2026-12-22T13%3A19%3A56Z&offset=10&ordering=-net",
+  "next": "https://ll.thespacedevs.com/2.2.0/launch/?format=json&limit=10&lsp__ids=121&mode=detailed&net__lt=2026-12-22T22%3A41%3A05Z&offset=10&ordering=-net",
   "previous": null,
   "results": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
       "slug": "starship-starlink-group-31-3-starship-flight-16",
       "flightclub_url": "https://flightclub.io/result?llId=82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "r_spacex_api_id": null,
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "status": {
-        "id": 6,
-        "name": "Launch in Flight",
-        "abbrev": "In Flight",
-        "description": "Launch in Flight"
+        "id": 3,
+        "name": "Launch Successful",
+        "abbrev": "Success",
+        "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
-      "last_updated": "2026-12-22T09:14:17Z",
+      "last_updated": "2026-12-22T19:51:54Z",
       "updates": [
+        {
+          "id": 17154,
+          "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
+          "comment": "Ship 43 has landed.",
+          "info_url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
+          "created_by": "Cosmic_Penguin",
+          "created_on": "2026-12-22T19:48:00Z"
+        },
         {
           "id": 17144,
           "profile_image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/profile_images/cosmic2520penguin_profile_20210817212020.png",
@@ -171,7 +179,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -184,8 +192,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -202,7 +210,7 @@
         "id": 9314,
         "configuration": {
           "id": 522,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/522/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/522/",
           "name": "Starship",
           "active": true,
           "reusable": true,
@@ -211,7 +219,7 @@
           "full_name": "Starship V3",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -224,8 +232,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -241,13 +249,13 @@
           "program": [
             {
               "id": 1,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/1/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/1/",
               "name": "SpaceX Starship",
               "description": "The SpaceX Starship is a fully reusable super heavy-lift launch vehicle under development by SpaceX since 2012, as a self-funded private spaceflight project.  The second stage of the Starship — is designed as a long-duration cargo and passenger-carrying spacecraft. It is expected to be initially used without any booster stage at all, as part of an extensive development program to prove out launch-and-landing and iterate on a variety of design details, particularly with respect to the vehicle's atmospheric reentry.",
               "agencies": [
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -282,8 +290,8 @@
           "info_url": "https://www.spacex.com/vehicles/starship",
           "wiki_url": "https://en.wikipedia.org/wiki/SpaceX_Starship#Block_3",
           "total_launch_count": 5,
-          "consecutive_successful_launches": 4,
-          "successful_launches": 4,
+          "consecutive_successful_launches": 5,
+          "successful_launches": 5,
           "failed_launches": 0,
           "pending_launches": 1,
           "attempted_landings": 5,
@@ -299,15 +307,15 @@
             "launcher_flight_number": 1,
             "launcher": {
               "id": 263,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/263/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/263/",
               "details": "Fifth Block 3 Super Heavy booster to fly with various enhancements including Raptor 3 engines, integrated interstage and 3 grid fins instead of 4 used. To be used on the 16th Starship flight test, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
-              "flight_proven": false,
+              "flight_proven": true,
               "serial_number": "Booster 23",
               "status": "active",
               "image_url": null,
               "successful_landings": 1,
               "attempted_landings": 1,
-              "flights": 0,
+              "flights": 1,
               "last_launch_date": "2026-12-21T21:13:57Z",
               "first_launch_date": "2026-12-21T21:13:57Z"
             },
@@ -324,7 +332,7 @@
                 "description": "",
                 "location": {
                   "id": 143,
-                  "url": "https://ll.thespacedevs.com/2.2.0/location/143/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/location/143/",
                   "name": "SpaceX Starbase, TX, USA",
                   "country_code": "USA",
                   "description": "Starbase is an industrial complex for Starship rockets and the headquarters of the American aerospace manufacturer company SpaceX. Located near Brownsville, Texas, United States, it has been under construction since the late 2010s by SpaceX. Starbase is composed of a spaceport near the Gulf of Mexico, a production facility at the Boca Chica village, and a small structure test site along the Texas State Highway 4.",
@@ -333,7 +341,7 @@
                   "total_launch_count": 25,
                   "total_landing_count": 15
                 },
-                "successful_landings": 1
+                "successful_landings": 2
               },
               "type": {
                 "id": 2,
@@ -349,23 +357,23 @@
         ],
         "spacecraft_stage": {
           "id": 926,
-          "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/flight/926/?format=json",
-          "mission_end": null,
+          "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/flight/926/",
+          "mission_end": "2026-12-22T19:45:19Z",
           "destination": "Low Earth Orbit",
           "launch_crew": [],
           "onboard_crew": [],
           "landing_crew": [],
           "spacecraft": {
             "id": 639,
-            "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/639/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/639/",
             "name": "Ship 43",
             "serial_number": "S43",
             "is_placeholder": false,
             "in_space": false,
-            "time_in_space": "P0D",
+            "time_in_space": "PT22H31M22S",
             "time_docked": "P0D",
-            "flights_count": 0,
-            "mission_ends_count": 0,
+            "flights_count": 1,
+            "mission_ends_count": 1,
             "status": {
               "id": 1,
               "name": "Active"
@@ -373,7 +381,7 @@
             "description": "Fifth V3 Starship to fly with various enhancements, to be used on the 16th Starship test flight, the 3rd Starship flight to deploy Starlink satellites into Low Earth Orbit.",
             "spacecraft_config": {
               "id": 46,
-              "url": "https://ll.thespacedevs.com/2.2.0/config/spacecraft/46/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/config/spacecraft/46/",
               "name": "Starship V3",
               "type": {
                 "id": 6,
@@ -381,7 +389,7 @@
               },
               "agency": {
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                 "name": "SpaceX",
                 "featured": true,
                 "type": "Commercial",
@@ -417,8 +425,8 @@
           "landing": {
             "id": 1996,
             "attempt": true,
-            "success": null,
-            "description": "Ship 43 will attempt to return to its launch site at Starbase.",
+            "success": true,
+            "description": "Ship 43 has returned to its launch site at Starbase.",
             "downrange_distance": 0,
             "location": {
               "id": 53,
@@ -427,7 +435,7 @@
               "description": "",
               "location": {
                 "id": 143,
-                "url": "https://ll.thespacedevs.com/2.2.0/location/143/?format=json",
+                "url": "https://ll.thespacedevs.com/2.2.0/location/143/",
                 "name": "SpaceX Starbase, TX, USA",
                 "country_code": "USA",
                 "description": "Starbase is an industrial complex for Starship rockets and the headquarters of the American aerospace manufacturer company SpaceX. Located near Brownsville, Texas, United States, it has been under construction since the late 2010s by SpaceX. Starbase is composed of a spaceport near the Gulf of Mexico, a production facility at the Boca Chica village, and a small structure test site along the Texas State Highway 4.",
@@ -436,7 +444,7 @@
                 "total_launch_count": 25,
                 "total_landing_count": 15
               },
-              "successful_landings": 1
+              "successful_landings": 2
             },
             "type": {
               "id": 2,
@@ -462,7 +470,7 @@
         "agencies": [
           {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -475,8 +483,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -495,7 +503,7 @@
       },
       "pad": {
         "id": 235,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/235/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/235/",
         "agency_id": 121,
         "name": "Orbital Launch Pad 2",
         "description": "The second launch and landing pad of the full version of the combined SpaceX Starship and Superheavy booster. To be first used for launch in 2025 with version 3 of Starship and the Superheavy booster.\r\n\r\nThe launch mount itself is named Orbital Launch Mount B.",
@@ -506,7 +514,7 @@
         "longitude": "-97.15799",
         "location": {
           "id": 143,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/143/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/143/",
           "name": "SpaceX Starbase, TX, USA",
           "country_code": "USA",
           "description": "Starbase is an industrial complex for Starship rockets and the headquarters of the American aerospace manufacturer company SpaceX. Located near Brownsville, Texas, United States, it has been under construction since the late 2010s by SpaceX. Starbase is composed of a spaceport near the Gulf of Mexico, a production facility at the Boca Chica village, and a small structure test site along the Texas State Highway 4.",
@@ -953,13 +961,13 @@
       "program": [
         {
           "id": 1,
-          "url": "https://ll.thespacedevs.com/2.2.0/program/1/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/program/1/",
           "name": "SpaceX Starship",
           "description": "The SpaceX Starship is a fully reusable super heavy-lift launch vehicle under development by SpaceX since 2012, as a self-funded private spaceflight project.  The second stage of the Starship — is designed as a long-duration cargo and passenger-carrying spacecraft. It is expected to be initially used without any booster stage at all, as part of an extensive development program to prove out launch-and-landing and iterate on a variety of design details, particularly with respect to the vehicle's atmospheric reentry.",
           "agencies": [
             {
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
               "name": "SpaceX",
               "type": "Commercial"
             }
@@ -977,13 +985,13 @@
         },
         {
           "id": 25,
-          "url": "https://ll.thespacedevs.com/2.2.0/program/25/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/program/25/",
           "name": "Starlink",
           "description": "Starlink is a satellite internet constellation operated by American aerospace company SpaceX",
           "agencies": [
             {
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
               "name": "SpaceX",
               "type": "Commercial"
             }
@@ -1001,7 +1009,7 @@
               "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png",
               "agency": {
                 "id": 121,
-                "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                 "name": "SpaceX",
                 "type": "Commercial"
               }
@@ -1030,7 +1038,7 @@
           "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
           "agency": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "type": "Commercial"
           }
@@ -1040,7 +1048,7 @@
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
       "slug": "falcon-9-block-5-amazon-leo-lf-04",
       "flightclub_url": "https://flightclub.io/result?llId=9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "r_spacex_api_id": null,
@@ -1166,7 +1174,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -1179,8 +1187,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -1197,7 +1205,7 @@
         "id": 9047,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -1206,7 +1214,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -1219,8 +1227,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -1236,25 +1244,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -1272,31 +1280,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -1348,7 +1356,7 @@
             "launcher_flight_number": 30,
             "launcher": {
               "id": 123,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/123/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/123/",
               "details": "Falcon 9 Block 5 booster first used for the Axiom Space Mission 2 Crew Dragon mission.",
               "flight_proven": true,
               "serial_number": "B1080",
@@ -1405,7 +1413,7 @@
         "agencies": [
           {
             "id": 1058,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1058/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1058/",
             "name": "Amazon Leo",
             "featured": false,
             "type": "Private",
@@ -1438,7 +1446,7 @@
       },
       "pad": {
         "id": 80,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/",
         "agency_id": 121,
         "name": "Space Launch Complex 40",
         "description": "",
@@ -1449,7 +1457,7 @@
         "longitude": "-80.57735736",
         "location": {
           "id": 12,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/12/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA",
           "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
@@ -1752,13 +1760,13 @@
       "program": [
         {
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.2.0/program/27/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/program/27/",
           "name": "Amazon Leo",
           "description": "Amazon Leo is a satellite internet constellation aimed at providing high-speed, low-latency broadband connectivity to underserved and remote areas globally. The project involves deploying a constellation of low Earth orbit (LEO) satellites to create a satellite internet network capable of delivering reliable internet access.",
           "agencies": [
             {
               "id": 1058,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/1058/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/1058/",
               "name": "Amazon Leo",
               "type": "Private"
             }
@@ -1789,7 +1797,7 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
       "slug": "falcon-9-block-5-ussf-491",
       "flightclub_url": "https://flightclub.io/result?llId=05ffd064-8ad7-417e-a36c-905f046c602f",
       "r_spacex_api_id": null,
@@ -1891,7 +1899,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -1904,8 +1912,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -1922,7 +1930,7 @@
         "id": 9320,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -1931,7 +1939,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -1944,8 +1952,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -1961,25 +1969,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -1997,31 +2005,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -2073,7 +2081,7 @@
             "launcher_flight_number": 19,
             "launcher": {
               "id": 193,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/193/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/193/",
               "details": "Falcon 9 booster debuting on Starlink Group 11-11.",
               "flight_proven": true,
               "serial_number": "B1093",
@@ -2130,7 +2138,7 @@
         "agencies": [
           {
             "id": 1041,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/",
             "name": "United States Space Force",
             "featured": false,
             "type": "Government",
@@ -2163,7 +2171,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
         "agency_id": null,
         "name": "Space Launch Complex 4E",
         "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
@@ -2174,7 +2182,7 @@
         "longitude": "-120.611",
         "location": {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA",
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -2441,7 +2449,7 @@
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
       "slug": "falcon-9-block-5-ussf-321",
       "flightclub_url": "https://flightclub.io/result?llId=204d06d4-dc38-4551-9f8b-129db30504c5",
       "r_spacex_api_id": null,
@@ -2519,7 +2527,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -2532,8 +2540,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -2550,7 +2558,7 @@
         "id": 9312,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -2559,7 +2567,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -2572,8 +2580,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -2589,25 +2597,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -2625,31 +2633,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -2701,7 +2709,7 @@
             "launcher_flight_number": 8,
             "launcher": {
               "id": 248,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/248/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/248/",
               "details": "Falcon 9 booster.",
               "flight_proven": true,
               "serial_number": "B1103",
@@ -2758,7 +2766,7 @@
         "agencies": [
           {
             "id": 1041,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/",
             "name": "United States Space Force",
             "featured": false,
             "type": "Government",
@@ -2791,7 +2799,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
         "agency_id": null,
         "name": "Space Launch Complex 4E",
         "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
@@ -2802,7 +2810,7 @@
         "longitude": "-120.611",
         "location": {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA",
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -3089,7 +3097,7 @@
     },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
       "slug": "falcon-9-block-5-nrol-53",
       "flightclub_url": "https://flightclub.io/result?llId=8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "r_spacex_api_id": null,
@@ -3199,7 +3207,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -3212,8 +3220,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -3230,7 +3238,7 @@
         "id": 9311,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -3239,7 +3247,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -3252,8 +3260,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -3269,25 +3277,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -3305,31 +3313,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -3381,7 +3389,7 @@
             "launcher_flight_number": 15,
             "launcher": {
               "id": 199,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/199/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/199/",
               "details": "Falcon 9 booster.",
               "flight_proven": true,
               "serial_number": "B1097",
@@ -3406,7 +3414,7 @@
                 "description": "LZ at Vandenberg",
                 "location": {
                   "id": 11,
-                  "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
                   "name": "Vandenberg SFB, CA, USA",
                   "country_code": "USA",
                   "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -3448,7 +3456,7 @@
         "agencies": [
           {
             "id": 181,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/",
             "name": "National Reconnaissance Office",
             "featured": false,
             "type": "Government",
@@ -3481,7 +3489,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
         "agency_id": null,
         "name": "Space Launch Complex 4E",
         "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
@@ -3492,7 +3500,7 @@
         "longitude": "-120.611",
         "location": {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA",
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -3778,7 +3786,7 @@
           "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-53_mission_patch_20261204053553.png",
           "agency": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "type": "Commercial"
           }
@@ -3788,7 +3796,7 @@
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
       "slug": "falcon-9-block-5-oneweb-21",
       "flightclub_url": "https://flightclub.io/result?llId=b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "r_spacex_api_id": null,
@@ -3898,7 +3906,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -3911,8 +3919,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -3929,7 +3937,7 @@
         "id": 9266,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -3938,7 +3946,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -3951,8 +3959,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -3968,25 +3976,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -4004,31 +4012,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -4080,7 +4088,7 @@
             "launcher_flight_number": 9,
             "launcher": {
               "id": 196,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/196/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/196/",
               "details": "Falcon 9 booster debuting on Starlink Group 12-15.",
               "flight_proven": true,
               "serial_number": "B1095",
@@ -4105,7 +4113,7 @@
                 "description": "LZ at Vandenberg",
                 "location": {
                   "id": 11,
-                  "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
                   "name": "Vandenberg SFB, CA, USA",
                   "country_code": "USA",
                   "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -4147,7 +4155,7 @@
         "agencies": [
           {
             "id": 1081,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1081/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1081/",
             "name": "Eutelsat OneWeb",
             "featured": false,
             "type": "Commercial",
@@ -4180,7 +4188,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
         "agency_id": null,
         "name": "Space Launch Complex 4E",
         "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
@@ -4191,7 +4199,7 @@
         "longitude": "-120.611",
         "location": {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA",
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -4502,13 +4510,13 @@
       "program": [
         {
           "id": 26,
-          "url": "https://ll.thespacedevs.com/2.2.0/program/26/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/program/26/",
           "name": "OneWeb",
           "description": "Satellite constellation in low Earth orbit that can provide high-speed broadband internet to rural and isolated areas.",
           "agencies": [
             {
               "id": 1081,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/1081/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/1081/",
               "name": "Eutelsat OneWeb",
               "type": "Commercial"
             }
@@ -4539,7 +4547,7 @@
     },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
       "slug": "falcon-9-block-5-nrol-132",
       "flightclub_url": "https://flightclub.io/result?llId=5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "r_spacex_api_id": null,
@@ -4657,7 +4665,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -4670,8 +4678,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -4688,7 +4696,7 @@
         "id": 9309,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -4697,7 +4705,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -4710,8 +4718,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -4727,25 +4735,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -4763,31 +4771,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -4839,7 +4847,7 @@
             "launcher_flight_number": 21,
             "launcher": {
               "id": 153,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/153/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/153/",
               "details": "Falcon 9 booster.",
               "flight_proven": true,
               "serial_number": "B1088",
@@ -4896,7 +4904,7 @@
         "agencies": [
           {
             "id": 181,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/",
             "name": "National Reconnaissance Office",
             "featured": false,
             "type": "Government",
@@ -4929,7 +4937,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
         "agency_id": null,
         "name": "Space Launch Complex 4E",
         "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
@@ -4940,7 +4948,7 @@
         "longitude": "-120.611",
         "location": {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA",
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -5210,7 +5218,7 @@
           "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-146_mission_patch_20241020111152.png",
           "agency": {
             "id": 181,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/181/",
             "name": "National Reconnaissance Office",
             "type": "Government"
           }
@@ -5220,7 +5228,7 @@
     },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
       "slug": "falcon-9-block-5-chorus",
       "flightclub_url": "https://flightclub.io/result?llId=8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "r_spacex_api_id": null,
@@ -5330,7 +5338,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -5343,8 +5351,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -5361,7 +5369,7 @@
         "id": 8100,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -5370,7 +5378,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -5383,8 +5391,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -5400,25 +5408,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -5436,31 +5444,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -5512,7 +5520,7 @@
             "launcher_flight_number": 15,
             "launcher": {
               "id": 190,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/190/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/190/",
               "details": "Falcon 9 booster.",
               "flight_proven": true,
               "serial_number": "B1090",
@@ -5537,7 +5545,7 @@
                 "description": "Landing Pad at SLC-40 for Falcon 9 boosters. Built as an replacement for LZ-1 & LZ-2.",
                 "location": {
                   "id": 12,
-                  "url": "https://ll.thespacedevs.com/2.2.0/location/12/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
                   "name": "Cape Canaveral SFS, FL, USA",
                   "country_code": "USA",
                   "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
@@ -5582,7 +5590,7 @@
       },
       "pad": {
         "id": 80,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/",
         "agency_id": 121,
         "name": "Space Launch Complex 40",
         "description": "",
@@ -5593,7 +5601,7 @@
         "longitude": "-80.57735736",
         "location": {
           "id": 12,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/12/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA",
           "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
@@ -5984,7 +5992,7 @@
     },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
       "slug": "falcon-9-block-5-ussf-380",
       "flightclub_url": "https://flightclub.io/result?llId=b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "r_spacex_api_id": null,
@@ -6094,7 +6102,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -6107,8 +6115,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -6125,7 +6133,7 @@
         "id": 9302,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -6134,7 +6142,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -6147,8 +6155,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -6164,25 +6172,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -6200,31 +6208,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -6276,7 +6284,7 @@
             "launcher_flight_number": 27,
             "launcher": {
               "id": 125,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/125/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/125/",
               "details": "Falcon 9 Block 5 booster.",
               "flight_proven": true,
               "serial_number": "B1082",
@@ -6333,7 +6341,7 @@
         "agencies": [
           {
             "id": 1041,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/1041/",
             "name": "United States Space Force",
             "featured": false,
             "type": "Government",
@@ -6366,7 +6374,7 @@
       },
       "pad": {
         "id": 16,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/16/",
         "agency_id": null,
         "name": "Space Launch Complex 4E",
         "description": "Space Launch Complex 4 East (SLC-4E) is a launch site at Vandenberg Space Force Base, California, U.S.\r\n\r\nThe pad was previously used by Atlas and Titan rockets between 1963 and 2005. The pad was built for use by Atlas-Agena rockets, but was later rebuilt to handle Titan rockets.",
@@ -6377,7 +6385,7 @@
         "longitude": "-120.611",
         "location": {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/11/",
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA",
           "description": "Vandenberg Space Force Base is a United States Space Force Base in Santa Barbara County, California. Established in 1941, Vandenberg Space Force Base is a space launch base, launching spacecraft from the Western Range, and also performs missile testing. The United States Space Force's Space Launch Delta 30 serves as the host delta for the base, equivalent to an Air Force air base wing. In addition to its military space launch mission, Vandenberg Space Force Base also hosts space launches for civil and commercial space entities, such as NASA and SpaceX.",
@@ -6644,7 +6652,7 @@
     },
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
       "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
       "flightclub_url": "https://flightclub.io/result?llId=d74afbc7-0de5-491c-be05-4e9c31f736ac",
       "r_spacex_api_id": null,
@@ -6655,7 +6663,7 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
       },
-      "last_updated": "2026-12-21T14:34:47Z",
+      "last_updated": "2026-12-22T14:46:48Z",
       "updates": [
         {
           "id": 16908,
@@ -6794,7 +6802,7 @@
       "hashtag": null,
       "launch_service_provider": {
         "id": 121,
-        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
         "name": "SpaceX",
         "featured": true,
         "type": "Commercial",
@@ -6807,8 +6815,8 @@
         "spacecraft": "Dragon",
         "launch_library_url": null,
         "total_launch_count": 759,
-        "consecutive_successful_launches": 243,
-        "successful_launches": 743,
+        "consecutive_successful_launches": 244,
+        "successful_launches": 744,
         "failed_launches": 15,
         "pending_launches": 133,
         "consecutive_successful_landings": 13,
@@ -6825,7 +6833,7 @@
         "id": 7754,
         "configuration": {
           "id": 164,
-          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/config/launcher/164/",
           "name": "Falcon 9",
           "active": true,
           "reusable": true,
@@ -6834,7 +6842,7 @@
           "full_name": "Falcon 9 Block 5",
           "manufacturer": {
             "id": 121,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
             "name": "SpaceX",
             "featured": true,
             "type": "Commercial",
@@ -6847,8 +6855,8 @@
             "spacecraft": "Dragon",
             "launch_library_url": null,
             "total_launch_count": 759,
-            "consecutive_successful_launches": 243,
-            "successful_launches": 743,
+            "consecutive_successful_launches": 244,
+            "successful_launches": 744,
             "failed_launches": 15,
             "pending_launches": 133,
             "consecutive_successful_landings": 13,
@@ -6864,25 +6872,25 @@
           "program": [
             {
               "id": 5,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/5/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/5/",
               "name": "Commercial Crew Program",
               "description": "The Commercial Crew Program (CCP) is a human spaceflight program operated by NASA, in association with American aerospace manufacturers Boeing and SpaceX. The program conducts rotations between the expeditions of the International Space Station program, transporting crews to and from the International Space Station (ISS) aboard Boeing Starliner and SpaceX Crew Dragon capsules, in the first crewed orbital spaceflights operated by private companies.",
               "agencies": [
                 {
                   "id": 80,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/80/",
                   "name": "Boeing",
                   "type": "Commercial"
                 },
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -6900,31 +6908,31 @@
             },
             {
               "id": 11,
-              "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
               "name": "Commercial Resupply Services",
               "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
               "agencies": [
                 {
                   "id": 44,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
                   "name": "National Aeronautics and Space Administration",
                   "type": "Government"
                 },
                 {
                   "id": 257,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                   "name": "Northrop Grumman Space Systems",
                   "type": "Commercial"
                 },
                 {
                   "id": 1020,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
                   "name": "Sierra Nevada Corporation",
                   "type": "Commercial"
                 },
                 {
                   "id": 121,
-                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
                   "name": "SpaceX",
                   "type": "Commercial"
                 }
@@ -6976,7 +6984,7 @@
             "launcher_flight_number": 9,
             "launcher": {
               "id": 197,
-              "url": "https://ll.thespacedevs.com/2.2.0/launcher/197/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/launcher/197/",
               "details": "Falcon 9 booster.",
               "flight_proven": true,
               "serial_number": "B1096",
@@ -7001,7 +7009,7 @@
                 "description": "Landing Pad at SLC-40 for Falcon 9 boosters. Built as an replacement for LZ-1 & LZ-2.",
                 "location": {
                   "id": 12,
-                  "url": "https://ll.thespacedevs.com/2.2.0/location/12/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
                   "name": "Cape Canaveral SFS, FL, USA",
                   "country_code": "USA",
                   "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
@@ -7029,7 +7037,7 @@
         ],
         "spacecraft_stage": {
           "id": 925,
-          "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/flight/925/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/flight/925/",
           "mission_end": null,
           "destination": "ISS",
           "launch_crew": [],
@@ -7037,13 +7045,13 @@
           "landing_crew": [],
           "spacecraft": {
             "id": 638,
-            "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/638/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/spacecraft/638/",
             "name": "Cygnus CRS NG-25 (S.S. James “Jim” A. Lovell)",
             "serial_number": null,
             "is_placeholder": false,
             "in_space": true,
-            "time_in_space": "P21DT22H45M42S",
-            "time_docked": "P20DT6H39M5S",
+            "time_in_space": "P22DT22H57M12S",
+            "time_docked": "P21DT6H50M35S",
             "flights_count": 1,
             "mission_ends_count": 0,
             "status": {
@@ -7053,7 +7061,7 @@
             "description": "This is the twenty-fourth flight to the ISS by the Cygnus spacecraft under the CRS program and their 13th under the CRS-2 program. This is also the 20th use of the enhanced size Cygnus.",
             "spacecraft_config": {
               "id": 32,
-              "url": "https://ll.thespacedevs.com/2.2.0/config/spacecraft/32/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/config/spacecraft/32/",
               "name": "Cygnus XL",
               "type": {
                 "id": 4,
@@ -7061,7 +7069,7 @@
               },
               "agency": {
                 "id": 257,
-                "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+                "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
                 "name": "Northrop Grumman Space Systems",
                 "featured": true,
                 "type": "Commercial",
@@ -7107,7 +7115,7 @@
               "description": "Pacific Ocean off the coast of Mahia Peninsula, New Zealand.",
               "location": {
                 "id": 10,
-                "url": "https://ll.thespacedevs.com/2.2.0/location/10/?format=json",
+                "url": "https://ll.thespacedevs.com/2.2.0/location/10/",
                 "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
                 "country_code": "NZL",
                 "description": "Rocket Lab Launch Complex 1 is a commercial spaceport located close to Ahuriri Point at the southern tip of Māhia Peninsula, on the east coast of New Zealand's North Island. It is owned and operated by private spaceflight company Rocket Lab and supports launches of the company's Electron rocket for small satellites. With the launch of Electron on 25 May 2017, it became the first private spaceport to host an orbital launch attempt, and the first site in New Zealand to host an orbital launch attempt. With the Electron launch of 21 January 2018, it became the first private spaceport to host a successful orbital launch.",
@@ -7130,7 +7138,7 @@
               "id": 648,
               "spacestation": {
                 "id": 4,
-                "url": "https://ll.thespacedevs.com/2.2.0/spacestation/4/?format=json",
+                "url": "https://ll.thespacedevs.com/2.2.0/spacestation/4/",
                 "name": "International Space Station",
                 "status": {
                   "id": 1,
@@ -7148,7 +7156,7 @@
                 "name": "Unity nadir",
                 "spacestation": {
                   "id": 4,
-                  "url": "https://ll.thespacedevs.com/2.2.0/spacestation/4/?format=json",
+                  "url": "https://ll.thespacedevs.com/2.2.0/spacestation/4/",
                   "name": "International Space Station"
                 }
               }
@@ -7170,7 +7178,7 @@
         "agencies": [
           {
             "id": 44,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
             "name": "National Aeronautics and Space Administration",
             "featured": true,
             "type": "Government",
@@ -7199,7 +7207,7 @@
           },
           {
             "id": 257,
-            "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+            "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
             "name": "Northrop Grumman Space Systems",
             "featured": true,
             "type": "Commercial",
@@ -7232,7 +7240,7 @@
       },
       "pad": {
         "id": 80,
-        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/?format=json",
+        "url": "https://ll.thespacedevs.com/2.2.0/pad/80/",
         "agency_id": 121,
         "name": "Space Launch Complex 40",
         "description": "",
@@ -7243,7 +7251,7 @@
         "longitude": "-80.57735736",
         "location": {
           "id": 12,
-          "url": "https://ll.thespacedevs.com/2.2.0/location/12/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/location/12/",
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA",
           "description": "Cape Canaveral Space Force Station (CCSFS) is an installation of the United States Space Force's Space Launch Delta 45, located on Cape Canaveral in Brevard County, Florida.",
@@ -7578,31 +7586,31 @@
       "program": [
         {
           "id": 11,
-          "url": "https://ll.thespacedevs.com/2.2.0/program/11/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/program/11/",
           "name": "Commercial Resupply Services",
           "description": "Commercial Resupply Services (CRS) are a series of flights awarded by NASA for the delivery of cargo and supplies to the International Space Station.The first CRS contracts were signed in 2008 and awarded $1.6 billion to SpaceX for twelve cargo Dragon and $1.9 billion to Orbital Sciences for eight Cygnus flights, covering deliveries to 2016. The Falcon 9 and Antares rockets were also developed under the CRS program to deliver cargo spacecraft to the ISS.",
           "agencies": [
             {
               "id": 44,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
               "name": "National Aeronautics and Space Administration",
               "type": "Government"
             },
             {
               "id": 257,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/257/",
               "name": "Northrop Grumman Space Systems",
               "type": "Commercial"
             },
             {
               "id": 1020,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/1020/",
               "name": "Sierra Nevada Corporation",
               "type": "Commercial"
             },
             {
               "id": 121,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/121/",
               "name": "SpaceX",
               "type": "Commercial"
             }
@@ -7620,37 +7628,37 @@
         },
         {
           "id": 17,
-          "url": "https://ll.thespacedevs.com/2.2.0/program/17/?format=json",
+          "url": "https://ll.thespacedevs.com/2.2.0/program/17/",
           "name": "International Space Station",
           "description": "The International Space Station programme is tied together by a complex set of legal, political and financial agreements between the sixteen nations involved in the project, governing ownership of the various components, rights to crewing and utilization, and responsibilities for crew rotation and resupply of the International Space Station. It was conceived in 1984 by President Ronald Reagan, during the Space Station Freedom project as it was originally called.",
           "agencies": [
             {
               "id": 16,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/16/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/16/",
               "name": "Canadian Space Agency",
               "type": "Government"
             },
             {
               "id": 27,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/27/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/27/",
               "name": "European Space Agency",
               "type": "Multinational"
             },
             {
               "id": 37,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/37/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/37/",
               "name": "Japan Aerospace Exploration Agency",
               "type": "Government"
             },
             {
               "id": 44,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/44/",
               "name": "National Aeronautics and Space Administration",
               "type": "Government"
             },
             {
               "id": 63,
-              "url": "https://ll.thespacedevs.com/2.2.0/agencies/63/?format=json",
+              "url": "https://ll.thespacedevs.com/2.2.0/agencies/63/",
               "name": "Russian Federal Space Agency (ROSCOSMOS)",
               "type": "Government"
             }
